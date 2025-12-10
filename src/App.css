@@ -1,0 +1,89 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* Table styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th, table td {
+  padding: 10px;
+  text-align: left;
+  border: 1px solid #dee2e6;
+}
+
+.normal {
+  background-color: #fff3cd; /* light yellow */
+  color: #856404;
+  font-weight: bold;
+  text-align: center;
+}
+
+.warning {
+  background-color: #ffe5b4; /* light orange */
+  color: #856404;
+  font-weight: bold;
+  text-align: center;
+}
+
+.danger {
+  background-color: #f8d7da; /* light red */
+  color: #721c24;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Table hover effect */
+table tbody tr:hover {
+  background-color: #f1f1f1;
+}
+
+/* Select filter */
+.form-select {
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+/* Container */
+.container {
+  margin: 20px auto;
+  max-width: 900px;
+} 
+
+
